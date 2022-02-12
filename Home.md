@@ -1,0 +1,1 @@
+This is the standard algorithm for generating a uniformly chosen random permutation. This version permits Sattolo cycles as well as seeded/keyed shuffles and unshuffles. For cryptography purposes, an external cryptographically secure RNG should be specified to produce deterministic, seeded shuffling and unshuffling.
